@@ -1,0 +1,14 @@
+﻿server:
+  port: 8080
+
+spring:
+  application:
+    name: smartestate-backend
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/smartestate_db
+
+jwt:
+  secret: change-this-to-a-long-random-secret-key
+  expiration: 86400000
+
