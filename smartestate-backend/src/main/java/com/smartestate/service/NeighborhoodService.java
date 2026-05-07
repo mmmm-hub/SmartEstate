@@ -1,4 +1,4 @@
-﻿package com.smartestate.service;
+package com.smartestate.service;
 
 public interface NeighborhoodService {
 }

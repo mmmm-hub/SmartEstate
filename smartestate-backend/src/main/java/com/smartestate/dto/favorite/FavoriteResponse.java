@@ -1,4 +1,4 @@
-﻿package com.smartestate.dto.favorite;
+package com.smartestate.dto.favorite;
 
 public class FavoriteResponse {
 }

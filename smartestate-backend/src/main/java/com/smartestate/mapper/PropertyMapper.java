@@ -1,4 +1,4 @@
-﻿package com.smartestate.mapper;
+package com.smartestate.mapper;
 
 public interface PropertyMapper {
 }

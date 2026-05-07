@@ -1,4 +1,4 @@
-﻿package com.smartestate.dto.comparison;
+package com.smartestate.dto.comparison;
 
 public class ComparisonRequest {
 }

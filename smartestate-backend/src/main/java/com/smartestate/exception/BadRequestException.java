@@ -1,4 +1,4 @@
-﻿package com.smartestate.exception;
+package com.smartestate.exception;
 
 public class BadRequestException extends RuntimeException {
     public BadRequestException(String message) {

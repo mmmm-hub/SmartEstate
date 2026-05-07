@@ -1,4 +1,4 @@
-﻿package com.smartestate.model;
+package com.smartestate.model;
 
 public class Recommendation {
 }

@@ -1,4 +1,4 @@
-﻿package com.smartestate.config;
+package com.smartestate.config;
 
 import org.springframework.context.annotation.Configuration;
 

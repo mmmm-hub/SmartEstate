@@ -1,4 +1,4 @@
-﻿package com.smartestate.dto.contact;
+package com.smartestate.dto.contact;
 
 public class ContactRequest {
 }

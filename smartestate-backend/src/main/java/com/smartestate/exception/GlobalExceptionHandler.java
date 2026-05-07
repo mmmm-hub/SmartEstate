@@ -1,4 +1,4 @@
-﻿package com.smartestate.exception;
+package com.smartestate.exception;
 
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 

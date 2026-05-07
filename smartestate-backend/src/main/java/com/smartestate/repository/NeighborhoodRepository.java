@@ -1,4 +1,4 @@
-﻿package com.smartestate.repository;
+package com.smartestate.repository;
 
 public interface NeighborhoodRepository {
 }

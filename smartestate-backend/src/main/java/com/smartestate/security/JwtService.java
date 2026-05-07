@@ -1,4 +1,4 @@
-﻿package com.smartestate.security;
+package com.smartestate.security;
 
 public class JwtService {
 }

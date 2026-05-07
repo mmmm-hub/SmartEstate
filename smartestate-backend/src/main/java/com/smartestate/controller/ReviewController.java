@@ -1,4 +1,4 @@
-﻿package com.smartestate.controller;
+package com.smartestate.controller;
 
 import org.springframework.web.bind.annotation.RestController;
 

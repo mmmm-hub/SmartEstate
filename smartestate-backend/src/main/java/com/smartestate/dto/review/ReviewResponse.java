@@ -1,4 +1,4 @@
-﻿package com.smartestate.dto.review;
+package com.smartestate.dto.review;
 
 public class ReviewResponse {
 }

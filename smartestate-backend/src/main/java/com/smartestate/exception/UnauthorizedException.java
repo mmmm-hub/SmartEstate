@@ -1,4 +1,4 @@
-﻿package com.smartestate.exception;
+package com.smartestate.exception;
 
 public class UnauthorizedException extends RuntimeException {
     public UnauthorizedException(String message) {

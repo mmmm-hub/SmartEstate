@@ -1,4 +1,4 @@
-﻿package com.smartestate.security;
+package com.smartestate.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -13,6 +13,7 @@ public class SecurityConfig {
         http
             .csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(auth -> auth
+                .requestMatchers("/api/ai/**").permitAll()
                 .anyRequest().permitAll()
             );
 

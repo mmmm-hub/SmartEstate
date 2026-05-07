@@ -1,4 +1,4 @@
-﻿package com.smartestate.dto.admin;
+package com.smartestate.dto.admin;
 
 public class DashboardStatsResponse {
 }
