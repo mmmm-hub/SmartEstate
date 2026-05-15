@@ -9,6 +9,12 @@ spring:
       uri: mongodb://localhost:27017/smartestate
 
 jwt:
-  secret: change-this-to-a-long-random-secret-key
+  secret: change-this-to-a-long-random-secret-key-for-smartestate
   expiration: 86400000
+
+groq:
+  api:
+    key: ${GROQ_API_KEY:}
+    url: https://api.groq.com/openai/v1/chat/completions
+  model: openai/gpt-oss-120b
 
