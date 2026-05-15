@@ -6,7 +6,7 @@ spring:
     name: smartestate-backend
   data:
     mongodb:
-      uri: mongodb://localhost:27017/smartestate_db
+      uri: mongodb://localhost:27017/smartestate
 
 jwt:
   secret: change-this-to-a-long-random-secret-key

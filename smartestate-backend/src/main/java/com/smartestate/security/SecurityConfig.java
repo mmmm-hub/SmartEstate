@@ -13,7 +13,10 @@ public class SecurityConfig {
         http
             .csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(auth -> auth
+                // Keep AI and test endpoints open for local development/testing.
                 .requestMatchers("/api/ai/**").permitAll()
+                .requestMatchers("/api/test/**").permitAll()
+                // Existing project behavior: currently allow all routes.
                 .anyRequest().permitAll()
             );
 
